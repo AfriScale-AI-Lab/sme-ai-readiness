@@ -17,7 +17,7 @@ The paper asks how well a firm's AI readiness can be predicted from its structur
 | `supplement/` | The paper's supplementary file, with Appendices A to E |
 | `survey/` | The survey questions and answer options |
 
-The survey responses are not included, because the export contains contact details. See [data/README.md](data/README.md).
+The survey responses are in `data/sme_survey_extract.xlsx`, with the identifying fields removed. See [data/README.md](data/README.md).
 
 Three result files have one row per Test firm: `a11_probas.csv`, `m5_test_probabilities.csv` and `a27_test_probabilities.csv`. They hold a row number, the readiness label and the models' predicted probabilities, with no other information about the firm.
 
@@ -32,7 +32,7 @@ python build_data.py
 python m5_delong_leaderboard.py
 ```
 
-`build_data.py` comes first, because the other analyses read its output. It needs the survey export. Some scripts also read results saved by others:
+`build_data.py` comes first, because the other analyses read its output. It reads the survey extract in `data/`. Some scripts also read results saved by others:
 
 - `a15` needs `a11`
 - `a26` needs `a25`
@@ -40,7 +40,7 @@ python m5_delong_leaderboard.py
 - `a31` needs `build_data.py` run with `SME_SPEC=primary` and again with `SME_SPEC=nine_tools`
 - `a28` needs `a16`, `a17`, `a23_a24`, `a27`, `m1_m3` and `m11`, and `m5` run with `SME_SPEC=inclusive`
 
-These run from the saved results alone, without the survey export: `a15_lift_decomposition.py`, `m7_base_learner_corr.py`, `repro_config.py`, `make_workflow_figure.py`, and every figure in `make_figures.py` except Figure 2.
+These run from the saved results alone, without the survey responses: `a15_lift_decomposition.py`, `m7_base_learner_corr.py`, `repro_config.py`, `make_workflow_figure.py`, and every figure in `make_figures.py` except Figure 2.
 
 ### Choosing the sample
 

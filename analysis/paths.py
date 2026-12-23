@@ -37,7 +37,11 @@ EXCLUDE_BLANK_AI = SPEC in ("primary", "nine_tools")
 # Whether the tool-use sub-score also counts the ninth tool (Appendix E.4).
 COUNT_NINTH_TOOL = SPEC == "nine_tools"
 
+# The published extract has the same layout as the full SurveyMonkey export, with the
+# identifying columns emptied. The full export is used instead when it is present.
 RAW_PATH = REPO / "data" / "sme_raw.xlsx"
+if not RAW_PATH.exists():
+    RAW_PATH = REPO / "data" / "sme_survey_extract.xlsx"
 DATA_DIR = REPO / "analysis" / f"data_{SPEC}"
 RESULTS_DIR = REPO / "analysis" / f"results_{SPEC}"
 

@@ -1,8 +1,10 @@
-# Survey responses: never commit
+# Raw survey export: never commit. Only the extract without identifying fields is published.
 data/*
 !data/README.md
+!data/sme_survey_extract.xlsx
 analysis/data_*/
 *.xlsx
+!data/sme_survey_extract.xlsx
 
 # Local files
 .venv/

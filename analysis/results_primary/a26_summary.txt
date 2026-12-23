@@ -1,0 +1,29 @@
+Diagnostics for the formative readiness index
+============================================================
+Specification: primary   n = 4,768
+
+Collinearity among the four indicators (VIF):
+  S_usage_n        R2 on others = 0.308   VIF = 1.45
+  S_awareness_n    R2 on others = 0.339   VIF = 1.51
+  S_perception_n   R2 on others = 0.022   VIF = 1.02
+  S_self_n         R2 on others = 0.094   VIF = 1.10
+
+Indicator validity (Spearman rho with each external anchor):
+  Areas currently using AI   S_usage_n        rho = +0.152   p = 6.5e-26
+  Areas currently using AI   S_awareness_n    rho = +0.164   p = 2.9e-30
+  Areas currently using AI   S_perception_n   rho = +0.492   p = 1.7e-289
+  Areas currently using AI   S_self_n         rho = +0.225   p = 6.6e-56
+  Barriers reported          S_usage_n        rho = +0.042   p = 3.6e-03
+  Barriers reported          S_awareness_n    rho = +0.018   p = 2.1e-01
+  Barriers reported          S_perception_n   rho = +0.563   p = 0.0e+00
+  Barriers reported          S_self_n         rho = +0.094   p = 7.6e-11
+
+MIMIC-style regression of each anchor on the standardised indicators (HC3):
+  Areas currently using AI   S_usage_n        beta = +0.047   p = 2.6e-03   R2 = 0.251
+  Areas currently using AI   S_awareness_n    beta = +0.056   p = 5.2e-04   R2 = 0.251
+  Areas currently using AI   S_perception_n   beta = +0.457   p = 1.4e-245   R2 = 0.251
+  Areas currently using AI   S_self_n         beta = +0.097   p = 1.5e-11   R2 = 0.251
+  Barriers reported          S_usage_n        beta = +0.024   p = 1.1e-01   R2 = 0.278
+  Barriers reported          S_awareness_n    beta = -0.045   p = 4.1e-03   R2 = 0.278
+  Barriers reported          S_perception_n   beta = +0.527   p = 0.0e+00   R2 = 0.278
+  Barriers reported          S_self_n         beta = +0.013   p = 3.2e-01   R2 = 0.278

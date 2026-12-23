@@ -1,0 +1,8 @@
+Model,Searcher,Budget,Budget meaning,min_resources,Grid size (full factorial),Exhaustive?
+k-NN,RandomizedSearchCV,20,n_iter,,20,yes
+LightGBM,HalvingRandomSearchCV (factor = 3),50,n_candidates,300.0,3888,no
+Random Forest,HalvingRandomSearchCV (factor = 3),40,n_candidates,300.0,432,no
+Extra Trees,HalvingRandomSearchCV (factor = 3),30,n_candidates,300.0,108,no
+HistGradientBoosting,HalvingRandomSearchCV (factor = 3),30,n_candidates,300.0,729,no
+SVM-RBF,RandomizedSearchCV,6,n_iter,,9,no
+Stacking Ensemble,RandomizedSearchCV,4,n_iter,,4,yes

@@ -1,0 +1,12 @@
+# Python 3.13. Versions used for the results in the paper.
+category_encoders==2.10.0
+lightgbm==4.7.0
+matplotlib==3.11.1
+numpy==2.4.6
+openpyxl==3.1.5
+pandas==3.0.5
+pyarrow==25.0.0
+scikit-learn==1.9.0
+scipy==1.18.0
+shap==0.52.0
+statsmodels==0.14.6

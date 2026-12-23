@@ -1,0 +1,4 @@
+Earlier split (all respondents): 3,188 / 1,063 / 1,063
+Present split (analytic sample): 2,860 / 954 / 954
+Both Test label sequences match the saved m5_test_probabilities.csv files.
+Present Test firms in the earlier Training or Validation data: 783 of 954 (82%)

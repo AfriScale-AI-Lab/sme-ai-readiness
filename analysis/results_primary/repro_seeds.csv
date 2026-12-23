@@ -1,0 +1,9 @@
+Component,Seed
+"Train/test split (test_size = 0.20, stratified)",42
+"Train/validation split (test_size = 0.25, stratified)",42
+"Tuning CV (PredefinedSplit, single fold)",n/a (deterministic)
+"Evaluation CV (StratifiedKFold, 5 folds, shuffled)",42
+Randomised / halving search samplers,42
+Every estimator random_state,42
+"Bootstrap confidence intervals (2,000 replicates)",42
+"Parallel analysis (1,000 random datasets)",42

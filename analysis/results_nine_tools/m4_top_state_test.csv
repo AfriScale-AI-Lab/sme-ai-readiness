@@ -1,0 +1,2 @@
+Top state,Top n,Top rate,Top CI,Reference state,Reference n,Reference rate,Reference CI,z,p,CIs overlap
+Kebbi State,42,0.6428571428571429,"[0.49, 0.77]",Lagos State,746,0.5656836461126006,"[0.53, 0.60]",0.9828841387839808,0.3256644650468661,True

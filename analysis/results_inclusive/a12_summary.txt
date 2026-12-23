@@ -1,0 +1,1 @@
+Joint R^2 of two dominant features onto continuous composite: 0.1529

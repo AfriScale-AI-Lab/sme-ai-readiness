@@ -1,0 +1,8 @@
+Firms: 4,768
+Firms whose label changes: 149 (3.1%); Low to High 77, High to Low 72
+Largest change in mean ROC-AUC over the repeated splits: 0.0030
+Nine tools, original Test firms: S 0.6438, S+U 0.6982, S+U+P 0.7187
+eight tools (paper): highest S_usage 0.8889, composite 0.1250 to 3.8889, median 2.3278, High 2,385
+eight tools (paper): structural share of the lift over the repeated splits 51.8%
+nine tools: highest S_usage 1.0000, composite 0.1250 to 4.0000, median 2.3750, High 2,390
+nine tools: structural share of the lift over the repeated splits 52.4%

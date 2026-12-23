@@ -1,0 +1,5 @@
+Scheme,n,AUC
+"Current (Likert=3, multi=0)",5314,0.7441520053807216
+Listwise deletion,5088,0.6937637476273867
+Likert missing = mode,5314,0.7304649335202412
+Drop missing self-assess,4223,0.7239165508896159

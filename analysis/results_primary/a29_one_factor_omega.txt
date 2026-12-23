@@ -1,0 +1,13 @@
+Primary sample, four sub-scores (n = 4,768): Cronbach's alpha 0.518
+   omega 0.738  first principal component (as in a22); loadings 0.80, 0.84, 0.30, 0.58
+   omega 0.590  one-factor model, principal axis; loadings 0.64, 0.86, 0.15, 0.34
+   omega 0.586  one-factor model, maximum likelihood; loadings 0.64, 0.86, 0.13, 0.33
+All respondents, four sub-scores (n = 5,314): Cronbach's alpha 0.684
+   omega 0.812  first principal component (as in a22); loadings 0.84, 0.85, 0.58, 0.59
+   omega 0.715  one-factor model, principal axis; loadings 0.80, 0.83, 0.40, 0.40
+   omega 0.713  one-factor model, maximum likelihood; loadings 0.80, 0.84, 0.38, 0.40
+Primary sample, with the fifth dimension of Section 4.9.4 (n = 4,768): Cronbach's alpha 0.607
+   omega 0.777  first principal component (as in a22); loadings 0.65, 0.74, 0.23, 0.74, 0.77
+   omega 0.666  one-factor model, principal axis; loadings 0.48, 0.59, 0.14, 0.67, 0.73
+   omega 0.647  one-factor model, maximum likelihood; loadings 0.34, 0.45, 0.12, 0.76, 0.83
+Loadings are in the order: tool adoption, awareness, perceived benefit, self-assessment, (fifth dimension).

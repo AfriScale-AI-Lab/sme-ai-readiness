@@ -1,0 +1,9 @@
+anchor,indicator,spearman_rho,p
+Areas currently using AI,S_usage_n,0.151611281848572,6.485081993885437e-26
+Areas currently using AI,S_awareness_n,0.16446018037951984,2.9262266173968645e-30
+Areas currently using AI,S_perception_n,0.49223395336430964,1.6605551726170329e-289
+Areas currently using AI,S_self_n,0.2252515357771548,6.595900165537277e-56
+Barriers reported,S_usage_n,0.04215200722373117,0.003600935739354869
+Barriers reported,S_awareness_n,0.01826255497937468,0.20737485455927662
+Barriers reported,S_perception_n,0.5632201426037557,0.0
+Barriers reported,S_self_n,0.09407340736064317,7.586980387389402e-11

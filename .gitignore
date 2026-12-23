@@ -1,0 +1,10 @@
+# Survey responses: never commit
+data/*
+!data/README.md
+analysis/data_*/
+*.xlsx
+
+# Local files
+.venv/
+__pycache__/
+.DS_Store

@@ -1,0 +1,30 @@
+Model,Hyperparameter,Values searched,n values
+k-NN,n_neighbors,"15, 25, 35, 50, 75",5
+k-NN,weights,"uniform, distance",2
+k-NN,metric,"minkowski, manhattan",2
+LightGBM,n_estimators,"100, 200, 400, 800",4
+LightGBM,learning_rate,"0.01, 0.03, 0.05, 0.1",4
+LightGBM,num_leaves,"15, 31, 63",3
+LightGBM,max_depth,"-1, 5, 10",3
+LightGBM,min_child_samples,"10, 20, 50",3
+LightGBM,reg_alpha,"0.0, 0.1, 1.0",3
+LightGBM,reg_lambda,"0.0, 0.1, 1.0",3
+Random Forest,n_estimators,"100, 200, 400",3
+Random Forest,max_depth,"None, 5, 10, 20",4
+Random Forest,min_samples_split,"2, 5, 10, 20",4
+Random Forest,min_samples_leaf,"1, 5, 10",3
+Random Forest,max_features,"sqrt, 0.5, 0.75",3
+Extra Trees,n_estimators,"200, 400, 600",3
+Extra Trees,max_depth,"None, 8, 15, 25",4
+Extra Trees,min_samples_split,"2, 5, 10",3
+Extra Trees,max_features,"sqrt, 0.5, 0.75",3
+HistGradientBoosting,max_iter,"100, 200, 400",3
+HistGradientBoosting,learning_rate,"0.01, 0.03, 0.1",3
+HistGradientBoosting,max_leaf_nodes,"15, 31, 63",3
+HistGradientBoosting,max_depth,"None, 5, 10",3
+HistGradientBoosting,l2_regularization,"0.0, 0.1, 1.0",3
+HistGradientBoosting,min_samples_leaf,"20, 50, 100",3
+SVM-RBF,C,"0.1, 1.0, 10.0",3
+SVM-RBF,kernel,rbf,1
+SVM-RBF,gamma,"scale, 0.01, 0.1",3
+Stacking Ensemble,final_estimator__meta_lr__C,"0.01, 0.1, 1.0, 10.0",4

@@ -1,0 +1,78 @@
+Specification: primary   n = 4,768
+
+Test-set results (single split)
+part                model feature_set  config  test_auc  ci_lo  ci_hi  pr_auc  val_auc
+ A/C             LightGBM           S   fixed    0.6334 0.5983 0.6672  0.6322      NaN
+ A/C             LightGBM           S retuned    0.6316 0.5953 0.6644  0.6322   0.5898
+ A/C             LightGBM         S+U   fixed    0.6933 0.6576 0.7253  0.6944      NaN
+ A/C             LightGBM         S+U retuned    0.6914 0.6559 0.7234  0.6908   0.7078
+ A/C             LightGBM       S+U+P   fixed    0.7115 0.6769 0.7435  0.7183      NaN
+ A/C             LightGBM       S+U+P retuned    0.7133 0.6784 0.7458  0.7106   0.7272
+ A/C             LightGBM           P   fixed    0.6792 0.6459 0.7107  0.6405      NaN
+ A/C             LightGBM           P retuned    0.6796 0.6461 0.7111  0.6408   0.7180
+ A/C             LightGBM         P+U   fixed    0.7003 0.6646 0.7325  0.6823      NaN
+ A/C             LightGBM         P+U retuned    0.7006 0.6652 0.7330  0.6831   0.7313
+   B                 k-NN           S retuned    0.6161 0.5798 0.6504  0.6173   0.6004
+   B        Random Forest           S retuned    0.6222 0.5856 0.6556  0.6241   0.5910
+   B          Extra Trees           S retuned    0.5927 0.5564 0.6290  0.5909   0.5372
+   B HistGradientBoosting           S retuned    0.6175 0.5804 0.6508  0.6214   0.5811
+   B              SVM-RBF           S retuned    0.6341 0.5988 0.6691  0.6403   0.6005
+
+Best parameters
+  LightGBM S: {'reg_lambda': 0.1, 'reg_alpha': 0.0, 'num_leaves': 15, 'n_estimators': 200, 'min_child_samples': 50, 'max_depth': 5, 'learning_rate': 0.01}
+  LightGBM S+U: {'reg_lambda': 1.0, 'reg_alpha': 0.1, 'num_leaves': 31, 'n_estimators': 100, 'min_child_samples': 10, 'max_depth': -1, 'learning_rate': 0.01}
+  LightGBM S+U+P: {'reg_lambda': 0.1, 'reg_alpha': 0.1, 'num_leaves': 15, 'n_estimators': 100, 'min_child_samples': 50, 'max_depth': 5, 'learning_rate': 0.01}
+  LightGBM P: {'reg_lambda': 0.1, 'reg_alpha': 0.1, 'num_leaves': 63, 'n_estimators': 400, 'min_child_samples': 10, 'max_depth': 10, 'learning_rate': 0.1}
+  LightGBM P+U: {'reg_lambda': 0.0, 'reg_alpha': 1.0, 'num_leaves': 31, 'n_estimators': 200, 'min_child_samples': 50, 'max_depth': 10, 'learning_rate': 0.03}
+  k-NN S: {'weights': 'uniform', 'n_neighbors': 75, 'metric': 'manhattan'}
+  Random Forest S: {'n_estimators': 200, 'min_samples_split': 20, 'min_samples_leaf': 10, 'max_features': 'sqrt', 'max_depth': 10}
+  Extra Trees S: {'n_estimators': 600, 'min_samples_split': 5, 'max_features': 0.75, 'max_depth': 15}
+  HistGradientBoosting S: {'min_samples_leaf': 50, 'max_leaf_nodes': 31, 'max_iter': 100, 'max_depth': 10, 'learning_rate': 0.03, 'l2_regularization': 0.1}
+  SVM-RBF S: {'kernel': 'rbf', 'gamma': 0.01, 'C': 10.0}
+
+DeLong (single split)
+           config               richer         baseline  auc_richer  auc_baseline   delta       z      p
+            fixed                  S+U                S      0.6933        0.6334  0.0599  3.8099 0.0001
+            fixed                S+U+P              S+U      0.7115        0.6933  0.0182  2.0128 0.0441
+            fixed                S+U+P                S      0.7115        0.6334  0.0781  4.4600 0.0000
+            fixed                  P+U                P      0.7003        0.6792  0.0211  3.0519 0.0023
+            fixed                S+U+P              P+U      0.7115        0.7003  0.0112  1.7715 0.0765
+          retuned                  S+U                S      0.6914        0.6316  0.0598  3.6905 0.0002
+          retuned                S+U+P              S+U      0.7133        0.6914  0.0219  2.0184 0.0436
+          retuned                S+U+P                S      0.7133        0.6316  0.0818  4.5032 0.0000
+          retuned                  P+U                P      0.7006        0.6796  0.0209  3.1552 0.0016
+          retuned                S+U+P              P+U      0.7133        0.7006  0.0128  2.1987 0.0279
+S across families                 k-NN LightGBM (fixed)      0.6161        0.6334 -0.0174 -1.8896 0.0588
+S across families        Random Forest LightGBM (fixed)      0.6222        0.6334 -0.0112 -1.8944 0.0582
+S across families          Extra Trees LightGBM (fixed)      0.5927        0.6334 -0.0407 -2.7011 0.0069
+S across families HistGradientBoosting LightGBM (fixed)      0.6175        0.6334 -0.0159 -2.4419 0.0146
+S across families              SVM-RBF LightGBM (fixed)      0.6341        0.6334  0.0007  0.0795 0.9367
+
+Repeated 10 x 5 CV
+ config feature_set   mean     sd    min    max  single_split_test_auc  single_split_percentile
+  fixed           S 0.6210 0.0115 0.5991 0.6524                 0.6334                  86.0000
+  fixed         S+U 0.7090 0.0158 0.6634 0.7363                 0.6933                  16.0000
+  fixed       S+U+P 0.7335 0.0184 0.6756 0.7652                 0.7115                  10.0000
+  fixed           P 0.7065 0.0197 0.6398 0.7501                 0.6792                   4.0000
+  fixed         P+U 0.7290 0.0185 0.6597 0.7662                 0.7003                   4.0000
+retuned           S 0.6200 0.0124 0.5935 0.6422                 0.6316                  86.0000
+retuned         S+U 0.7028 0.0157 0.6621 0.7288                 0.6914                  24.0000
+retuned       S+U+P 0.7329 0.0188 0.6726 0.7653                 0.7133                  14.0000
+retuned           P 0.7067 0.0197 0.6398 0.7501                 0.6796                   4.0000
+retuned         P+U 0.7293 0.0182 0.6618 0.7673                 0.7006                   4.0000
+
+ config richer baseline  mean_delta  sd_delta  share_positive       t      p
+  fixed    S+U        S      0.0880    0.0130          1.0000 13.0482 0.0000
+  fixed  S+U+P      S+U      0.0245    0.0087          1.0000  5.4082 0.0000
+  fixed  S+U+P        S      0.1125    0.0155          1.0000 13.9684 0.0000
+  fixed    P+U        P      0.0225    0.0065          1.0000  6.6550 0.0000
+  fixed  S+U+P      P+U      0.0045    0.0062          0.7400  1.3995 0.1680
+retuned    S+U        S      0.0828    0.0125          1.0000 12.7480 0.0000
+retuned  S+U+P      S+U      0.0301    0.0110          1.0000  5.2899 0.0000
+retuned  S+U+P        S      0.1129    0.0159          1.0000 13.6474 0.0000
+retuned    P+U        P      0.0226    0.0066          1.0000  6.6287 0.0000
+retuned  S+U+P      P+U      0.0036    0.0059          0.7200  1.1741 0.2460
+
+Ordinal encoding: test AUC 0.7102 [0.6752, 0.7423] vs target 0.7115; DeLong z = 0.426, p = 0.670; repeated CV 0.7307 vs 0.7335 (mean delta -0.0029, t = -2.44, p = 0.018)
+
+In-sample OLS R^2 of composite on the two ordinal-coded features: 0.2294  (n = 4,713)

@@ -1,0 +1,29 @@
+Model,actual,predicted,count
+k-NN,0,0,313
+k-NN,0,1,164
+k-NN,1,0,175
+k-NN,1,1,302
+LightGBM,0,0,320
+LightGBM,0,1,157
+LightGBM,1,0,175
+LightGBM,1,1,302
+Random Forest,0,0,312
+Random Forest,0,1,165
+Random Forest,1,0,158
+Random Forest,1,1,319
+Extra Trees,0,0,322
+Extra Trees,0,1,155
+Extra Trees,1,0,171
+Extra Trees,1,1,306
+HistGradientBoosting,0,0,322
+HistGradientBoosting,0,1,155
+HistGradientBoosting,1,0,178
+HistGradientBoosting,1,1,299
+SVM-RBF,0,0,322
+SVM-RBF,0,1,155
+SVM-RBF,1,0,167
+SVM-RBF,1,1,310
+Stacking Ensemble,0,0,322
+Stacking Ensemble,0,1,155
+Stacking Ensemble,1,0,174
+Stacking Ensemble,1,1,303

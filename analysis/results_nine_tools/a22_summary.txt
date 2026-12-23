@@ -1,0 +1,16 @@
+Dimensionality and internal consistency of composite label
+============================================================
+
+Cronbach's alpha: 0.5208
+McDonald's omega (principal-component approximation): 0.7365
+
+Loadings (first principal component):
+  S_usage_n: +0.800
+  S_awareness_n: +0.843
+  S_perception_n: +0.283
+  S_self_n: +0.575
+
+Kaiser rule: 1 component(s)
+Parallel analysis: 1 component(s)
+
+Internal consistency is low for a reflective scale. The paper treats the composite as a formative index (Section 3.4.1).

@@ -1,0 +1,4 @@
+Cell,n,weight_own_mean,weight_prior
+smallest state cell,27,0.6681877721681662,0.33181222783183384
+median state cell,71,0.9939401985084158,0.006059801491584249
+largest state cell,590,1.0,0.0

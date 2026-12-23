@@ -1,0 +1,21 @@
+Case,P,Feature,Level,shap
+most confident High,0.9168872362487877,digital_proficiency,Very high (staff are highly skilled in advanced digital tools and technology),1.0335204063741736
+most confident High,0.9168872362487877,company_digital_use,Fully digital (everything runs smoothly with technology),0.7552550704583652
+most confident High,0.9168872362487877,sector,ICT,0.3506103425093136
+most confident High,0.9168872362487877,state,Katsina State,0.1547967544791904
+most confident High,0.9168872362487877,gender_female,0,0.05843941181506571
+most confident High,0.9168872362487877,how_long,d) 6-10 years,0.026180397850046555
+most confident High,0.9168872362487877,ownership_type,Sole proprietorship,0.018790986672691707
+most confident High,0.9168872362487877,employees,Micro (less than 10 employees),-0.0127131436555698
+most confident High,0.9168872362487877,revenue,less than 5 million,0.0068514835685155
+most confident High,0.9168872362487877,gender_male,1,0.0004798812906709693
+most confident Low,0.1016834203644096,digital_proficiency,Low (basic digital skills for essential tasks),-0.7904774491901987
+most confident Low,0.1016834203644096,sector,Construction,-0.5418591422597412
+most confident Low,0.1016834203644096,state,Kogi State,-0.5256101064099152
+most confident Low,0.1016834203644096,company_digital_use,Just getting started (trying out some few tools),-0.39100666856442684
+most confident Low,0.1016834203644096,ownership_type,Partnership,0.05317284372729558
+most confident Low,0.1016834203644096,gender_female,0,0.03909803849180263
+most confident Low,0.1016834203644096,employees,Micro (less than 10 employees),-0.030386410949617405
+most confident Low,0.1016834203644096,revenue,less than 5 million,-0.005472406331668916
+most confident Low,0.1016834203644096,how_long,c) 3-5 years,0.0048011614063319715
+most confident Low,0.1016834203644096,gender_male,1,0.000507242267784721

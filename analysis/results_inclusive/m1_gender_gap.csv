@@ -1,0 +1,5 @@
+Group,n,n_high,pct_high,diff,z,p
+Female,2311,983.0,0.425356988316746,,,
+Male,3003,1679.0,0.5591075591075592,,,
+Unknown,0,0.0,,,,
+Female vs Male (two-proportion z-test),5314,,,-0.13375057079081315,-9.667034589125356,0.0

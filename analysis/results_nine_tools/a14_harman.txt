@@ -1,0 +1,12 @@
+Harman's Single-Factor Test
+============================================================
+First component variance: 42.6%
+CMV concern: NO
+
+Component 1 loadings:
+S_perception_n         0.166488
+S_self_n               0.283950
+S_usage_n              0.427478
+company_digital_use    0.474462
+digital_proficiency    0.489714
+S_awareness_n          0.493947

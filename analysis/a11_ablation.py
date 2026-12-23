@@ -1,5 +1,5 @@
 """
-Nested feature-set ablation (Section 4.4, Table 2, Figure 6).
+Nested feature-set ablation (Section 4.4, Table 2, Figure 5).
 
 Fits LightGBM on three nested feature sets:
   S       structural features only: sector, state, employees, revenue, how_long,

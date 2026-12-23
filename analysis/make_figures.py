@@ -1,8 +1,8 @@
 """
-Draws Figures 2 to 18 and Figure B1 from the files in results_primary/.
+Draws Figures D1, 2, 3, 4, 5, 6, 7, D2, D3, 8, D4 to D9 and E1 and Figure B1 from the files in results_primary/.
 
-File numbers run one behind the paper: fig_01.png is Figure 2 and fig_17.png is
-Figure 18. Figure 1 comes from make_workflow_figure.py. Figure 3 (fig_02.png) also
+The file numbers keep the order of an earlier draft: fig_01.png is Figure D1 and
+fig_17.png is Figure E1. Figure 1 comes from make_workflow_figure.py. Figure 2 (fig_02.png) also
 needs data_primary/subscores.parquet, which build_data.py writes.
 
 Each figure is drawn at the aspect ratio of the space it fills in the paper.

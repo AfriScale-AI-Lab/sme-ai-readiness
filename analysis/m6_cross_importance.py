@@ -1,5 +1,5 @@
 """
-Permutation importance across model families (Section 4.5.4, Figure 11).
+Permutation importance across model families (Section 4.5.3, Figure 8).
 
 SHAP values are computed for LightGBM only. Permutation importance works with any
 classifier, so it checks whether the feature ranking also holds for other families:

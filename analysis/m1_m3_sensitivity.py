@@ -1,6 +1,6 @@
 """
 Raw readiness gap by founder gender (Section 4.10) and missing-data sensitivity
-(Section 4.9.3).
+(Appendix E.3).
 
 Missing-data variants:
   (a) the paper's handling: missing agreement item = 3 (Neutral), blank

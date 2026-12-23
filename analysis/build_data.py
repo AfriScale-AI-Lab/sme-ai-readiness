@@ -36,7 +36,7 @@ def load_and_build():
     # The question's own column in the export is an empty heading. The nine columns
     # from there hold the first eight tools and miss the ninth (Zendesk Answer Bot /
     # IBM Watson Assistant). SME_SPEC=nine_tools starts one column later and counts
-    # all nine; Section 4.9.4 reports the difference.
+    # all nine; Appendix E.4 reports the difference.
     NLP_PARENT_Q = find_col(df, "Natural Language Processing")
     nlp_start_idx = df.columns.get_loc(NLP_PARENT_Q)
     if isinstance(nlp_start_idx, np.ndarray):

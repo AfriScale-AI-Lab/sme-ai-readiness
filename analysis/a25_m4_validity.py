@@ -1,6 +1,6 @@
 """
 External validity of the composite (Section 3.4.2), and readiness rates by state
-and sector with Wilson 95% CIs (Section 4.3, Figure 5).
+and sector with Wilson 95% CIs (Section 4.3, Figure 4).
 
 The composite is correlated with two counts that are not used to build it: the
 number of business areas in which the firm applies AI, and the number of barriers

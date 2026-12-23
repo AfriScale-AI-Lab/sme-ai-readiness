@@ -1,5 +1,5 @@
 """
-Descriptive statistics (Sections 4.1 and 4.2, Figure 4): the distribution of the
+Descriptive statistics (Sections 4.1 and 4.2, Figure 3): the distribution of the
 composite, and readiness rates by firm group with Wilson 95% intervals.
 """
 import numpy as np

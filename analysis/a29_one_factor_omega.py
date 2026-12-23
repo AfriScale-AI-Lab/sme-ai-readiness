@@ -143,7 +143,7 @@ def main():
     primary = [r for r, blank in rows if not blank]
     for label, sample, k in (("Primary sample, four sub-scores", primary, 4),
                              ("All respondents, four sub-scores", [r for r, _ in rows], 4),
-                             ("Primary sample, with the fifth dimension of Section 4.9.4", primary, 5)):
+                             ("Primary sample, with the fifth dimension of Appendix E.4", primary, 5)):
         X = [[r[i] for r in sample] for i in range(k)]
         R = corr(X)
         lines.append(f"{label} (n = {len(sample):,}): Cronbach's alpha {alpha(X):.3f}")

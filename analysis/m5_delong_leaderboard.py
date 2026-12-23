@@ -1,6 +1,6 @@
 """
 Model comparison on the held-out Test partition (Section 4.7, Tables 4 and 5,
-Figures 12 to 14).
+Figures D4 to D6).
 
 Fits all seven models with the settings in Table 3 and reports:
   - 2,000-replicate bootstrap 95% CIs for each metric
@@ -236,7 +236,7 @@ def main():
         m.fit(X_fit, y_fit)
         pp = m.predict_proba(X_test)[:, 1]
         # Threshold metrics classify at predicted probability >= 0.5 for every model, the same
-        # rule the confusion matrices (Figure 13) use. SVC.predict() thresholds the decision
+        # rule the confusion matrices (Figure D5) use. SVC.predict() thresholds the decision
         # function, not the Platt-scaled probability, so for the SVM the two rules disagree on a
         # few firms.
         pred = (pp >= 0.5).astype(int)
@@ -314,7 +314,7 @@ def main():
                            index=y_test.index)
     prob_df["y_test"] = y_test.values
     prob_df.to_csv(OUT / "m5_test_probabilities.csv")
-    # Confusion matrices from the same predictions as the leaderboard (Figure 13 / Table 4).
+    # Confusion matrices from the same predictions as the leaderboard (Figure D5 / Table 4).
     cm_rows = []
     for n in predictions:
         pred = predictions[n][1]

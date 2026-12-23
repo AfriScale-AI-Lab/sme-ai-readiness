@@ -10,7 +10,7 @@ The sample is selected with the SME_SPEC environment variable:
               Shows the effect of the exclusion.
 
   nine_tools  as primary, with the ninth AI tool counted in S_usage_n
-              The check in Section 4.9.4. The other samples count the first eight.
+              The check in Appendix E.4. The other samples count the first eight.
 
   notebook    S_self_n = v / 5        all 5,314 respondents
               The label used in the original notebook, on which the hyperparameter
@@ -34,7 +34,7 @@ SELF_NORM = "div5" if SPEC == "notebook" else "minmax"
 # Whether to drop respondents who left the entire AI section blank.
 EXCLUDE_BLANK_AI = SPEC in ("primary", "nine_tools")
 
-# Whether the tool-use sub-score also counts the ninth tool (Section 4.9.4).
+# Whether the tool-use sub-score also counts the ninth tool (Appendix E.4).
 COUNT_NINTH_TOOL = SPEC == "nine_tools"
 
 RAW_PATH = REPO / "data" / "sme_raw.xlsx"

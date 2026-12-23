@@ -1,6 +1,6 @@
 """
-SHAP values for LightGBM (Section 4.5, Figures 7 to 10) and the meta-learner's
-coefficients (Section 4.8.2, Figure 17).
+SHAP values for LightGBM (Section 4.5, Figures 6, 7, D2 and D3) and the meta-learner's
+coefficients (Section 4.8, Figure D9).
 
 Outputs
   m10_shap_global.csv       mean |SHAP| per feature

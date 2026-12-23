@@ -1,5 +1,5 @@
 """
-Correlation between base-learner predictions (Section 4.8.1, Figure 16) and the
+Correlation between base-learner predictions (Section 4.8, Figure D8) and the
 stacking gain, from the Test probabilities saved by m5_delong_leaderboard.py.
 """
 import numpy as np

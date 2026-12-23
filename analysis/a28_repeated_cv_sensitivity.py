@@ -13,12 +13,12 @@ configuration (100 estimators, learning rate 0.03, 15 leaves, unlimited depth,
 class_weight balanced, n_jobs 1, seed 42); target encoder and median imputer fitted
 inside each training fold. The baseline must reproduce a27's fold values exactly.
 
-  1. Weighting (Table 7): unit, PCA first-component, standardised equal-variance.
-  2. Threshold (Table 8): median, 40th and 60th percentiles, tertile extremes.
-  3. Continuous formulation (Section 4.9.2): LightGBM regression, R^2 over 10 x 5 KFold.
-  4. Missing data (Section 4.9.3): Likert mode imputation, listwise deletion, dropping
+  1. Weighting (Table E1): unit, PCA first-component, standardised equal-variance.
+  2. Threshold (Table E2): median, 40th and 60th percentiles, tertile extremes.
+  3. Continuous formulation (Appendix E.2): LightGBM regression, R^2 over 10 x 5 KFold.
+  4. Missing data (Appendix E.3): Likert mode imputation, listwise deletion, dropping
      imputed self-assessments, and the inclusive sample (blank-AI firms retained).
-  5. Composite content (Section 4.9.4): fifth dimension, and the structural share of the
+  5. Composite content (Appendix E.4): fifth dimension, and the structural share of the
      lift above chance across the four constructions of a17.
   6. Fairness (Section 4.10): with and without the gender indicators; per-fold AUC,
      true-positive-rate gap and selection-rate gap (female minus male, threshold 0.5).

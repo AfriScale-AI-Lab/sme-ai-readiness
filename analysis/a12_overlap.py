@@ -1,6 +1,6 @@
 """
 Overlap between the two digital-maturity features and the label (Section 3.5.1,
-Figure 2).
+Figure D1).
 
 digital_proficiency and company_digital_use come from the same respondent as the
 label, so part of what they predict is shared content. Reports:

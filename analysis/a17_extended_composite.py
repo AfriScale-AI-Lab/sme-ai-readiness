@@ -1,5 +1,5 @@
 """
-Does adding the four unused agreement items change the composite? (Section 4.9.4)
+Does adding the four unused agreement items change the composite? (Appendix E.4)
 
 The survey's agreement grid has five items, of which the composite uses only the
 first ("We know how AI could be used in our business"). The other four are

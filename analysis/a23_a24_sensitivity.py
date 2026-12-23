@@ -1,6 +1,6 @@
 """
-Weighting sensitivity (Section 4.9.1, Table 7), threshold sensitivity and a
-continuous formulation (Section 4.9.2, Table 8, Figure 18), on the Test partition.
+Weighting sensitivity (Appendix E.1, Table E1), threshold sensitivity and a
+continuous formulation (Appendix E.2, Table E2, Figure E1), on the Test partition.
 a28_repeated_cv_sensitivity.py repeats all three over repeated cross-validation.
 
 Weighting schemes:

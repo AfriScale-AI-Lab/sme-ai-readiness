@@ -1,5 +1,5 @@
 """
-Learning curves (Section 4.7.5, Figure 15).
+Learning curves (Appendix D, Figure D7).
 
 The SVM is built with probability=False here. Scoring on roc_auc uses
 decision_function when predict_proba is unavailable, which gives identical

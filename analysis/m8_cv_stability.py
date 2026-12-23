@@ -1,5 +1,5 @@
 """
-Cross-validation stability (Section 4.7.4, Table 6).
+Cross-validation stability (Appendix D, Table D1).
 
 5-fold stratified cross-validation on the Training partition, matching the
 notebook's CV_EVAL = StratifiedKFold(n_splits=5, shuffle=True, random_state=42).

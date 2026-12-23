@@ -1,5 +1,5 @@
 """
-What changes when the tool-use sub-score counts all nine AI tools (Section 4.9.4).
+What changes when the tool-use sub-score counts all nine AI tools (Appendix E.4).
 
 The paper's label counts the first eight tools in question 14 of the survey. This
 script compares it with a label that also counts the ninth: how many firms change

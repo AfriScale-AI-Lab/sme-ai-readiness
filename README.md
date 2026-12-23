@@ -14,6 +14,7 @@ The paper asks how well a firm's AI readiness can be predicted from its structur
 | `analysis/results_nine_tools/` | A check that also counts the ninth AI tool (Section 4.9.4) |
 | `analysis/results_notebook/` | Two result files for the label used in the original notebook, needed by `a30_tuning_overlap.py` |
 | `notebook/` | The original modelling notebook, kept as the record of the hyperparameter search |
+| `supplement/` | The paper's supplementary file, with Appendices A to C |
 | `survey/` | The survey questions and answer options |
 
 The survey responses are not included, because the export contains contact details. See [data/README.md](data/README.md).

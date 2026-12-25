@@ -89,3 +89,8 @@ For example: `SME_SPEC=inclusive python build_data.py`.
 
 - **Hyperparameters.** The settings in Table 3 were chosen in an earlier search on all 5,314 respondents. Section 3.7 and Appendix C of the paper explain how that search relates to the sample analysed here.
 - **Tool-use score.** The survey lists nine AI tools (question 14), but a column-selection error means that the paper's usage sub-score counts only the first eight. The ninth is Zendesk Answer Bot / IBM Watson Assistant. Appendix E.4 reports what changes when it is counted. To repeat that check, run `build_data.py`, `a11_ablation.py`, `a25_m4_validity.py`, `a31_nine_tools.py`, `m5_delong_leaderboard.py` and `m6_cross_importance.py` with `SME_SPEC=nine_tools`.
+
+## Contributors
+
+- Taiwo Amoo ([TaiAm](https://github.com/TaiAm))
+- Oladimeji Abaniwonnda ([Dimejitech](https://github.com/Dimejitech))
